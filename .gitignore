@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+build/
+dist/
+*.egg-info/
+
+# Environment variables
+.env
+
+# Project Results and History
+results/
+results_history/
+data/
+data - Copy/
+*.csv
+*.log
+
+# Unit test / coverage reports
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS specific
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
